@@ -3,7 +3,6 @@ from sqlalchemy import ForeignKey, JSON, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column
 from database import Base
 
-
 class DevicesOrm(Base):
     __tablename__ = "devices"
 
